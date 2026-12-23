@@ -1,0 +1,511 @@
+{
+  "Name": "树一8.3",
+  "TimeLayouts": {
+    "97e35bbd-364e-523c-a2d4-afdafa3b75bf": {
+      "Name": "周五作息",
+      "Layouts": [
+        {
+          "StartTime": "07:10:00",
+          "EndTime": "07:54:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "07:54:00",
+          "EndTime": "08:00:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "08:00:00",
+          "EndTime": "08:45:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "08:45:00",
+          "EndTime": "08:55:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "08:55:00",
+          "EndTime": "09:40:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "09:40:00",
+          "EndTime": "10:10:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "大课间",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "10:10:00",
+          "EndTime": "11:00:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "11:00:00",
+          "EndTime": "11:10:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "11:10:00",
+          "EndTime": "11:50:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "11:50:00",
+          "EndTime": "12:25:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "12:25:00",
+          "EndTime": "13:00:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "13:00:00",
+          "EndTime": "13:50:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "午休",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "13:50:00",
+          "EndTime": "14:35:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "14:35:00",
+          "EndTime": "14:45:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "14:45:00",
+          "EndTime": "15:30:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "15:30:00",
+          "EndTime": "15:40:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "15:40:00",
+          "EndTime": "16:20:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "16:20:00",
+          "EndTime": "16:30:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "16:30:00",
+          "EndTime": "17:00:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        }
+      ],
+      "IsOverlay": false,
+      "OverlaySourceId": null,
+      "AttachedObjects": {},
+      "IsActive": false
+    },
+    "d1af0a8f-cda1-57d5-b2f7-90ad1183ff88": {
+      "Name": "标准作息",
+      "Layouts": [
+        {
+          "StartTime": "07:10:00",
+          "EndTime": "07:50:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "07:50:00",
+          "EndTime": "08:00:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "08:00:00",
+          "EndTime": "08:45:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "08:45:00",
+          "EndTime": "08:55:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "08:55:00",
+          "EndTime": "09:40:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "09:40:00",
+          "EndTime": "10:10:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "大课间",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "10:10:00",
+          "EndTime": "11:00:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "11:00:00",
+          "EndTime": "11:15:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "11:15:00",
+          "EndTime": "12:10:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "12:10:00",
+          "EndTime": "12:20:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "12:20:00",
+          "EndTime": "13:00:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "13:00:00",
+          "EndTime": "13:50:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "午休",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "13:50:00",
+          "EndTime": "14:35:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "14:35:00",
+          "EndTime": "14:45:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "14:45:00",
+          "EndTime": "15:30:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "15:30:00",
+          "EndTime": "15:40:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "15:40:00",
+          "EndTime": "16:20:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "16:20:00",
+          "EndTime": "16:30:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "16:30:00",
+          "EndTime": "17:00:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "17:00:00",
+          "EndTime": "17:45:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "晚饭",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "17:45:00",
+          "EndTime": "19:10:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "19:10:00",
+          "EndTime": "19:20:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "19:20:00",
+          "EndTime": "20:35:00",
+          "TimeType": 0,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        }
+      ],
+      "IsOverlay": false,
+      "OverlaySourceId": null,
+      "AttachedObjects": {},
+      "IsActive": false
+    }
+  },
+  "ClassPlans": {},
+  "Subjects": {},
+  "IsOverlayClassPlanEnabled": false,
+  "OverlayClassPlanId": null,
+  "TempClassPlanId": null,
+  "TempClassPlanSetupTime": "0001-01-01T00:00:00",
+  "ClassPlanGroups": {
+    "acaf4ef0-e261-4262-b941-34ea93cb4369": {
+      "Name": "默认",
+      "IsGlobal": false,
+      "IsActive": false
+    },
+    "00000000-0000-0000-0000-000000000000": {
+      "Name": "全局课表群",
+      "IsGlobal": true,
+      "IsActive": false
+    }
+  },
+  "SelectedClassPlanGroupId": "acaf4ef0-e261-4262-b941-34ea93cb4369",
+  "TempClassPlanGroupId": null,
+  "TempClassPlanGroupExpireTime": "0001-01-01T00:00:00",
+  "IsTempClassPlanGroupEnabled": false,
+  "TempClassPlanGroupType": 1,
+  "Id": "03322a16-de43-5d29-91c2-52204d9a5f02",
+  "OrderedSchedules": {},
+  "IsActive": false
+}

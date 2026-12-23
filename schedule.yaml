@@ -1,0 +1,277 @@
+school: 树一8.3
+publish:
+  base_url: https://raw.githubusercontent.com/ShirasuAzusa2233/classisland-mgmt-cfg/main
+policy:
+  AllowExitManagement: true
+timelayouts:
+  标准作息:
+    items:
+    - start: 07:10
+      end: 07:50
+      type: class
+    - start: 07:50
+      end: 08:00
+      type: break
+    - start: 08:00
+      end: 08:45
+      type: class
+    - start: 08:45
+      end: 08:55
+      type: break
+    - start: 08:55
+      end: 09:40
+      type: class
+    - start: 09:40
+      end: '10:10'
+      type: break
+      name: 大课间
+    - start: '10:10'
+      end: '11:00'
+      type: class
+    - start: '11:00'
+      end: '11:15'
+      type: break
+    - start: '11:15'
+      end: '12:10'
+      type: class
+    - start: '12:10'
+      end: '12:20'
+      type: break
+    - start: '12:20'
+      end: '13:00'
+      type: class
+    - start: '13:00'
+      end: '13:50'
+      type: break
+      name: 午休
+    - start: '13:50'
+      end: '14:35'
+      type: class
+    - start: '14:35'
+      end: '14:45'
+      type: break
+    - start: '14:45'
+      end: '15:30'
+      type: class
+    - start: '15:30'
+      end: '15:40'
+      type: break
+    - start: '15:40'
+      end: '16:20'
+      type: class
+    - start: '16:20'
+      end: '16:30'
+      type: break
+    - start: '16:30'
+      end: '17:00'
+      type: class
+    - start: '17:00'
+      end: '17:45'
+      type: break
+      name: 晚饭
+    - start: '17:45'
+      end: '19:10'
+      type: class
+    - start: '19:10'
+      end: '19:20'
+      type: break
+    - start: '19:20'
+      end: '20:35'
+      type: class
+  周五作息:
+    items:
+    - start: 07:10
+      end: 07:54
+      type: class
+    - start: 07:54
+      end: 08:00
+      type: break
+    - start: 08:00
+      end: 08:45
+      type: class
+    - start: 08:45
+      end: 08:55
+      type: break
+    - start: 08:55
+      end: 09:40
+      type: class
+    - start: 09:40
+      end: '10:10'
+      type: break
+      name: 大课间
+    - start: '10:10'
+      end: '11:00'
+      type: class
+    - start: '11:00'
+      end: '11:10'
+      type: break
+    - start: '11:10'
+      end: '11:50'
+      type: class
+    - start: '11:50'
+      end: '12:25'
+      type: break
+    - start: '12:25'
+      end: '13:00'
+      type: class
+    - start: '13:00'
+      end: '13:50'
+      type: break
+      name: 午休
+    - start: '13:50'
+      end: '14:35'
+      type: class
+    - start: '14:35'
+      end: '14:45'
+      type: break
+    - start: '14:45'
+      end: '15:30'
+      type: class
+    - start: '15:30'
+      end: '15:40'
+      type: break
+    - start: '15:40'
+      end: '16:20'
+      type: class
+    - start: '16:20'
+      end: '16:30'
+      type: break
+    - start: '16:30'
+      end: '17:00'
+      type: class
+classes:
+- id: SYZXOPS
+  name: 树一8.3
+  timelayout: 标准作息
+  weeks: 2
+  schedule:
+    mon@1:
+    - 班会
+    - 数学
+    - 地理
+    - 语文
+    - 英语
+    - 语文
+    - 体育
+    - 化学
+    - 生物
+    - 语文
+    - 数学
+    - 数学
+    tue@1:
+    - 语文
+    - 地理
+    - 数学
+    - 语文
+    - 美术
+    - 英语
+    - 英语
+    - 历史
+    - 数学
+    - 物理
+    - 语文
+    - 语文
+    wed@1:
+    - 英语
+    - 物理
+    - 语文
+    - 化学
+    - 数学
+    - 数学
+    - 体育
+    - 生物
+    - 历史
+    - 政治
+    - 英语
+    - 英语
+    thu@1:
+    - 政治
+    - 政治
+    - 英语
+    - 生物
+    - 信息技术
+    - 物理
+    - 数学
+    - 物理
+    - 音乐
+    - 英语
+    - 政治
+    - 生物
+    fri@1:
+      timelayout: 周五作息
+      classes:
+      - 生物
+      - 历史
+      - 数学
+      - 英语
+      - 语文
+      - 化学
+      - 地理
+      - 政治
+      - 体育
+      - 班会
+    mon@2:
+    - 班会
+    - 数学
+    - 地理
+    - 语文
+    - 英语
+    - 语文
+    - 体育
+    - 化学
+    - 生物
+    - 语文
+    - 语文
+    - 数学
+    wed@2:
+    - 英语
+    - 物理
+    - 语文
+    - 化学
+    - 数学
+    - 数学
+    - 体育
+    - 生物
+    - 历史
+    - 政治
+    - 英语
+    - 历史
+    tue@2:
+    - 语文
+    - 地理
+    - 数学
+    - 语文
+    - 美术
+    - 英语
+    - 英语
+    - 历史
+    - 数学
+    - 物理
+    - 化学
+    - 地理
+    thu@2:
+    - 历史
+    - 政治
+    - 英语
+    - 生物
+    - 信息技术
+    - 物理
+    - 数学
+    - 物理
+    - 音乐
+    - 英语
+    - 物理
+    - 物理
+    fri@2:
+      timelayout: 周五作息
+      classes:
+      - 地理
+      - 历史
+      - 数学
+      - 英语
+      - 语文
+      - 化学
+      - 地理
+      - 政治
+      - 体育
+      - 班会
