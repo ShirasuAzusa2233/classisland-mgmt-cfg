@@ -1,4 +1,4 @@
-# ClassIsland 集控配置 · 树一8.3
+# ClassIsland 集控配置 · 诸城市树一中学 树一8.3
 
 静态集控仓库，班级 ID：`SYZXOPS`
 
