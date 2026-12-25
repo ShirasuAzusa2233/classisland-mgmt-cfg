@@ -1,5 +1,5 @@
 {
-  "Name": "树一8.3",
+  "Name": "诸城市树一中学",
   "TimeLayouts": {},
   "ClassPlans": {},
   "Subjects": {
@@ -193,7 +193,7 @@
   "TempClassPlanGroupExpireTime": "0001-01-01T00:00:00",
   "IsTempClassPlanGroupEnabled": false,
   "TempClassPlanGroupType": 1,
-  "Id": "03322a16-de43-5d29-91c2-52204d9a5f02",
+  "Id": "87913fe5-91a3-5d7d-b3bc-ec8e7112c1ab",
   "OrderedSchedules": {},
   "IsActive": false
 }

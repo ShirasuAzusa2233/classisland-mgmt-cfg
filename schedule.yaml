@@ -26,18 +26,18 @@ timelayouts:
       type: break
       name: 大课间
     - start: '10:10'
-      end: '11:00'
+      end: '10:55'
       type: class
-    - start: '11:00'
-      end: '11:15'
+    - start: '10:55'
+      end: '11:05'
       type: break
-    - start: '11:15'
-      end: '12:10'
+    - start: '11:05'
+      end: '11:50'
       type: class
-    - start: '12:10'
-      end: '12:20'
+    - start: '11:50'
+      end: '12:15'
       type: break
-    - start: '12:20'
+    - start: '12:15'
       end: '13:00'
       type: class
     - start: '13:00'
@@ -63,9 +63,9 @@ timelayouts:
       end: '16:30'
       type: break
     - start: '16:30'
-      end: '17:00'
+      end: '17:20'
       type: class
-    - start: '17:00'
+    - start: '17:20'
       end: '17:45'
       type: break
       name: 晚饭
@@ -100,15 +100,15 @@ timelayouts:
       type: break
       name: 大课间
     - start: '10:10'
-      end: '11:00'
+      end: '10:55'
       type: class
-    - start: '11:00'
-      end: '11:10'
+    - start: '10:55'
+      end: '11:05'
       type: break
-    - start: '11:10'
-      end: '11:50'
+    - start: '11:05'
+      end: '12:10'
       type: class
-    - start: '11:50'
+    - start: '12:10'
       end: '12:25'
       type: break
     - start: '12:25'
