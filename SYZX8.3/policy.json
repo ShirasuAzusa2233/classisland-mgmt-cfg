@@ -1,0 +1,11 @@
+{
+  "DisableProfileClassPlanEditing": true,
+  "DisableProfileTimeLayoutEditing": true,
+  "DisableProfileSubjectsEditing": true,
+  "DisableProfileEditing": true,
+  "DisableSettingsEditing": false,
+  "DisableSplashCustomize": false,
+  "DisableDebugMenu": false,
+  "AllowExitManagement": true,
+  "DisableEasterEggs": false
+}
