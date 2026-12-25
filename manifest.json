@@ -3,19 +3,19 @@
   "OrganizationName": "诸城市树一中学",
   "CoreVersion": "2.0.0.0",
   "ClassPlanSource": {
-    "Value": "https://raw.githubusercontent.com/ShirasuAzusa2233/classisland-mgmt-cfg/main/{id}/classplans.json",
-    "Version": 7
+    "Value": "https://cdn.jsdelivr.net/gh/ShirasuAzusa2233/classisland-mgmt-cfg@main/{id}/classplans.json",
+    "Version": 8
   },
   "TimeLayoutSource": {
-    "Value": "https://raw.githubusercontent.com/ShirasuAzusa2233/classisland-mgmt-cfg/main/{id}/timelayouts.json",
-    "Version": 7
+    "Value": "https://cdn.jsdelivr.net/gh/ShirasuAzusa2233/classisland-mgmt-cfg@main/{id}/timelayouts.json",
+    "Version": 8
   },
   "SubjectsSource": {
-    "Value": "https://raw.githubusercontent.com/ShirasuAzusa2233/classisland-mgmt-cfg/main/{id}/subjects.json",
-    "Version": 7
+    "Value": "https://cdn.jsdelivr.net/gh/ShirasuAzusa2233/classisland-mgmt-cfg@main/{id}/subjects.json",
+    "Version": 8
   },
   "PolicySource": {
-    "Value": "https://raw.githubusercontent.com/ShirasuAzusa2233/classisland-mgmt-cfg/main/{id}/policy.json",
-    "Version": 4
+    "Value": "https://cdn.jsdelivr.net/gh/ShirasuAzusa2233/classisland-mgmt-cfg@main/{id}/policy.json",
+    "Version": 5
   }
 }
