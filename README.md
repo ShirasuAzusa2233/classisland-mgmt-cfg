@@ -5,6 +5,7 @@
 - `manifest.json` 集控清单入口
 - `policy.json` 集控策略（允许退出集控，未锁定设置/档案编辑）
 - `b9234024-3214-4a67-9dd0-25e28a2302ab/` 树一8.3 教室客户端（按 CUID 命名）下的课表/作息/科目
+- `0588a9df-694b-45bd-9b6b-9913ebb733ef/` 树一8.4 教室客户端（按 CUID 命名）下的课表/作息/科目
 - `SYZXOPS/` 旧的按班级 ID 下发配置，保留作回退
 - `schedule.yaml` 源课表，改课表时改它再重新生成 JSON，并递增 manifest.json 中对应 Version
 

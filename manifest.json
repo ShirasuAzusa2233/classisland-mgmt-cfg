@@ -4,15 +4,15 @@
   "CoreVersion": "2.0.0.0",
   "ClassPlanSource": {
     "Value": "https://raw.githubusercontent.com/ShirasuAzusa2233/classisland-mgmt-cfg/main/{cuid}/classplans.json",
-    "Version": 4
+    "Version": 5
   },
   "TimeLayoutSource": {
     "Value": "https://raw.githubusercontent.com/ShirasuAzusa2233/classisland-mgmt-cfg/main/{cuid}/timelayouts.json",
-    "Version": 4
+    "Version": 5
   },
   "SubjectsSource": {
     "Value": "https://raw.githubusercontent.com/ShirasuAzusa2233/classisland-mgmt-cfg/main/{cuid}/subjects.json",
-    "Version": 4
+    "Version": 5
   },
   "PolicySource": {
     "Value": "https://raw.githubusercontent.com/ShirasuAzusa2233/classisland-mgmt-cfg/main/policy.json",
