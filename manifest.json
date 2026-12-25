@@ -15,7 +15,7 @@
     "Version": 5
   },
   "PolicySource": {
-    "Value": "https://raw.githubusercontent.com/ShirasuAzusa2233/classisland-mgmt-cfg/main/policy.json",
-    "Version": 1
+    "Value": "https://raw.githubusercontent.com/ShirasuAzusa2233/classisland-mgmt-cfg/main/{cuid}/policy.json",
+    "Version": 2
   }
 }
