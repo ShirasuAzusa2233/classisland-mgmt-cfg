@@ -433,11 +433,22 @@
         },
         {
           "StartTime": "17:00:00",
-          "EndTime": "17:45:00",
+          "EndTime": "17:25:00",
           "TimeType": 1,
           "IsHideDefault": false,
           "DefaultClassId": "00000000-0000-0000-0000-000000000000",
           "BreakName": "晚饭",
+          "ActionSet": null,
+          "AttachedObjects": {},
+          "IsActive": false
+        },
+        {
+          "StartTime": "17:25:00",
+          "EndTime": "17:45:00",
+          "TimeType": 1,
+          "IsHideDefault": false,
+          "DefaultClassId": "00000000-0000-0000-0000-000000000000",
+          "BreakName": "",
           "ActionSet": null,
           "AttachedObjects": {},
           "IsActive": false
